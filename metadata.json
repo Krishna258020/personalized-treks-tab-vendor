@@ -1,0 +1,5 @@
+{
+  "name": "Personalized Trek Panel",
+  "description": "A vendor panel to view trek submissions and create personalized deals for customers. Includes features for individual and company bookings, with dynamic forms for traveler details and invoice generation.",
+  "requestFramePermissions": []
+}
